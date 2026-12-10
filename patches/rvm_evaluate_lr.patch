@@ -1,0 +1,13 @@
+diff --git a/evaluation/evaluate_lr.py b/evaluation/evaluate_lr.py
+index 92d671f..0ff54d7 100644
+--- a/evaluation/evaluate_lr.py
++++ b/evaluation/evaluate_lr.py
+@@ -179,7 +179,7 @@ class MetricGRAD:
+     @staticmethod
+     def gauss_filter(sigma, epsilon=1e-2):
+         half_size = np.ceil(sigma * np.sqrt(-2 * np.log(np.sqrt(2 * np.pi) * sigma * epsilon)))
+-        size = np.int(2 * half_size + 1)
++        size = int(2 * half_size + 1)  # was np.int, removed in numpy 1.24 (Mat-ltt has 1.26.4)
+ 
+         # create filter in x axis
+         filter_x = np.zeros((size, size))

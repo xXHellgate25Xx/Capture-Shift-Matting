@@ -1,0 +1,1208 @@
+{
+  "subset": "videomatte_static",
+  "condition": "h264",
+  "truth_root": "D:\\Bach_Khoa\\Thac_si\\Dataset\\tier_h_sd",
+  "clips": [
+    {
+      "clip": "0000",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0000",
+      "foreground_clip": "0015",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0001",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0025",
+      "foreground_clip": "0020",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0002",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0050",
+      "foreground_clip": "0065",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0003",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0075",
+      "foreground_clip": "0081",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0004",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0100",
+      "foreground_clip": "0112",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0005",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0005",
+      "foreground_clip": "0137",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0006",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0030",
+      "foreground_clip": "0192",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0007",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0055",
+      "foreground_clip": "0198",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0008",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0080",
+      "foreground_clip": "0243",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0009",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0105",
+      "foreground_clip": "0247",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0010",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0010",
+      "foreground_clip": "0266",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0011",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0035",
+      "foreground_clip": "0282",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0012",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0060",
+      "foreground_clip": "0291",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0013",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0085",
+      "foreground_clip": "0296",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0014",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0110",
+      "foreground_clip": "0301",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0015",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0015",
+      "foreground_clip": "0305",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0016",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0040",
+      "foreground_clip": "0311",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0017",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0065",
+      "foreground_clip": "0316",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0018",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0090",
+      "foreground_clip": "0361",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0019",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0115",
+      "foreground_clip": "0375",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0020",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0020",
+      "foreground_clip": "0404",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0021",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0045",
+      "foreground_clip": "0410",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0022",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0070",
+      "foreground_clip": "0455",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0023",
+      "level": 0,
+      "condition": "h264",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0095",
+      "foreground_clip": "0460",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0024",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0000",
+      "foreground_clip": "0015",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0025",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0025",
+      "foreground_clip": "0020",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0026",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0050",
+      "foreground_clip": "0065",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0027",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0075",
+      "foreground_clip": "0081",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0028",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0100",
+      "foreground_clip": "0112",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0029",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0005",
+      "foreground_clip": "0137",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0030",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0030",
+      "foreground_clip": "0192",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0031",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0055",
+      "foreground_clip": "0198",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0032",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0080",
+      "foreground_clip": "0243",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0033",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0105",
+      "foreground_clip": "0247",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0034",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0010",
+      "foreground_clip": "0266",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0035",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0035",
+      "foreground_clip": "0282",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0036",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0060",
+      "foreground_clip": "0291",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0037",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0085",
+      "foreground_clip": "0296",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0038",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0110",
+      "foreground_clip": "0301",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0039",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0015",
+      "foreground_clip": "0305",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0040",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0040",
+      "foreground_clip": "0311",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0041",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0065",
+      "foreground_clip": "0316",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0042",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0090",
+      "foreground_clip": "0361",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0043",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0115",
+      "foreground_clip": "0375",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0044",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0020",
+      "foreground_clip": "0404",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0045",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0045",
+      "foreground_clip": "0410",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0046",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0070",
+      "foreground_clip": "0455",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0047",
+      "level": 1,
+      "condition": "h264",
+      "param": 6,
+      "target_degradation": 0.1,
+      "source_clip": "0095",
+      "foreground_clip": "0460",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0048",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0000",
+      "foreground_clip": "0015",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0049",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0025",
+      "foreground_clip": "0020",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0050",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0050",
+      "foreground_clip": "0065",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0051",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0075",
+      "foreground_clip": "0081",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0052",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0100",
+      "foreground_clip": "0112",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0053",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0005",
+      "foreground_clip": "0137",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0054",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0030",
+      "foreground_clip": "0192",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0055",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0055",
+      "foreground_clip": "0198",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0056",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0080",
+      "foreground_clip": "0243",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0057",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0105",
+      "foreground_clip": "0247",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0058",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0010",
+      "foreground_clip": "0266",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0059",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0035",
+      "foreground_clip": "0282",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0060",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0060",
+      "foreground_clip": "0291",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0061",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0085",
+      "foreground_clip": "0296",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0062",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0110",
+      "foreground_clip": "0301",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0063",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0015",
+      "foreground_clip": "0305",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0064",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0040",
+      "foreground_clip": "0311",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0065",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0065",
+      "foreground_clip": "0316",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0066",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0090",
+      "foreground_clip": "0361",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0067",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0115",
+      "foreground_clip": "0375",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0068",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0020",
+      "foreground_clip": "0404",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0069",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0045",
+      "foreground_clip": "0410",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0070",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0070",
+      "foreground_clip": "0455",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0071",
+      "level": 2,
+      "condition": "h264",
+      "param": 15,
+      "target_degradation": 0.2,
+      "source_clip": "0095",
+      "foreground_clip": "0460",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0072",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0000",
+      "foreground_clip": "0015",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0073",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0025",
+      "foreground_clip": "0020",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0074",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0050",
+      "foreground_clip": "0065",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0075",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0075",
+      "foreground_clip": "0081",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0076",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0100",
+      "foreground_clip": "0112",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0077",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0005",
+      "foreground_clip": "0137",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0078",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0030",
+      "foreground_clip": "0192",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0079",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0055",
+      "foreground_clip": "0198",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0080",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0080",
+      "foreground_clip": "0243",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0081",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0105",
+      "foreground_clip": "0247",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0082",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0010",
+      "foreground_clip": "0266",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0083",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0035",
+      "foreground_clip": "0282",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0084",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0060",
+      "foreground_clip": "0291",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0085",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0085",
+      "foreground_clip": "0296",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0086",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0110",
+      "foreground_clip": "0301",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0087",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0015",
+      "foreground_clip": "0305",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0088",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0040",
+      "foreground_clip": "0311",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0089",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0065",
+      "foreground_clip": "0316",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0090",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0090",
+      "foreground_clip": "0361",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0091",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0115",
+      "foreground_clip": "0375",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0092",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0020",
+      "foreground_clip": "0404",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0093",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0045",
+      "foreground_clip": "0410",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0094",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0070",
+      "foreground_clip": "0455",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0095",
+      "level": 3,
+      "condition": "h264",
+      "param": 18,
+      "target_degradation": 0.3,
+      "source_clip": "0095",
+      "foreground_clip": "0460",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0096",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0000",
+      "foreground_clip": "0015",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0097",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0025",
+      "foreground_clip": "0020",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0098",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0050",
+      "foreground_clip": "0065",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0099",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0075",
+      "foreground_clip": "0081",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0100",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0100",
+      "foreground_clip": "0112",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0101",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0005",
+      "foreground_clip": "0137",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0102",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0030",
+      "foreground_clip": "0192",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0103",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0055",
+      "foreground_clip": "0198",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0104",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0080",
+      "foreground_clip": "0243",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0105",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0105",
+      "foreground_clip": "0247",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0106",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0010",
+      "foreground_clip": "0266",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0107",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0035",
+      "foreground_clip": "0282",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0108",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0060",
+      "foreground_clip": "0291",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0109",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0085",
+      "foreground_clip": "0296",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0110",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0110",
+      "foreground_clip": "0301",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0111",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0015",
+      "foreground_clip": "0305",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0112",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0040",
+      "foreground_clip": "0311",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0113",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0065",
+      "foreground_clip": "0316",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0114",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0090",
+      "foreground_clip": "0361",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0115",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0115",
+      "foreground_clip": "0375",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0116",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0020",
+      "foreground_clip": "0404",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0117",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0045",
+      "foreground_clip": "0410",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0118",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0070",
+      "foreground_clip": "0455",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0119",
+      "level": 4,
+      "condition": "h264",
+      "param": 20,
+      "target_degradation": 0.4,
+      "source_clip": "0095",
+      "foreground_clip": "0460",
+      "background_category": "roomwall"
+    }
+  ],
+  "codec": "libx264 CRF, yuv444p, preset medium, BT.709; ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+}

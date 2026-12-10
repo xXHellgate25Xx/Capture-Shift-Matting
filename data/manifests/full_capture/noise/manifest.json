@@ -1,0 +1,5707 @@
+{
+  "subset": "videomatte_static",
+  "condition": "noise",
+  "truth_root": "D:\\Bach_Khoa\\Thac_si\\Dataset\\tier_a_sd",
+  "clips": [
+    {
+      "clip": "0000",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0006",
+      "foreground_clip": "0098",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0001",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0007",
+      "foreground_clip": "0106",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0002",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0008",
+      "foreground_clip": "0134",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0003",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0009",
+      "foreground_clip": "0143",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0004",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0010",
+      "foreground_clip": "0149",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0005",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0011",
+      "foreground_clip": "0171",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0006",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0012",
+      "foreground_clip": "0195",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0007",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0013",
+      "foreground_clip": "0237",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0008",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0014",
+      "foreground_clip": "0240",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0009",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0015",
+      "foreground_clip": "0272",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0010",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0016",
+      "foreground_clip": "0308",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0011",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0017",
+      "foreground_clip": "0330",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0012",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0018",
+      "foreground_clip": "0347",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0013",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0019",
+      "foreground_clip": "0403",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0014",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0020",
+      "foreground_clip": "0409",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0015",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0021",
+      "foreground_clip": "0431",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0016",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0022",
+      "foreground_clip": "0446",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0017",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0023",
+      "foreground_clip": "0474",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0018",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0024",
+      "foreground_clip": "0001",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0019",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0025",
+      "foreground_clip": "0033",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0020",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0026",
+      "foreground_clip": "0039",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0021",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0027",
+      "foreground_clip": "0044",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0022",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0028",
+      "foreground_clip": "0076",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0023",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0029",
+      "foreground_clip": "0092",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0024",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0030",
+      "foreground_clip": "0098",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0025",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0031",
+      "foreground_clip": "0106",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0026",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0032",
+      "foreground_clip": "0134",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0027",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0033",
+      "foreground_clip": "0143",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0028",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0034",
+      "foreground_clip": "0149",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0029",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0035",
+      "foreground_clip": "0171",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0030",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0036",
+      "foreground_clip": "0195",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0031",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0037",
+      "foreground_clip": "0237",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0032",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0038",
+      "foreground_clip": "0240",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0033",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0039",
+      "foreground_clip": "0272",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0034",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0040",
+      "foreground_clip": "0308",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0035",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0041",
+      "foreground_clip": "0330",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0036",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0042",
+      "foreground_clip": "0347",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0037",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0043",
+      "foreground_clip": "0403",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0038",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0044",
+      "foreground_clip": "0409",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0039",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0045",
+      "foreground_clip": "0431",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0040",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0046",
+      "foreground_clip": "0446",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0041",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0047",
+      "foreground_clip": "0474",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0042",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0048",
+      "foreground_clip": "0001",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0043",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0049",
+      "foreground_clip": "0033",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0044",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0050",
+      "foreground_clip": "0039",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0045",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0051",
+      "foreground_clip": "0044",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0046",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0052",
+      "foreground_clip": "0076",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0047",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0053",
+      "foreground_clip": "0092",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0048",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0054",
+      "foreground_clip": "0098",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0049",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0055",
+      "foreground_clip": "0106",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0050",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0056",
+      "foreground_clip": "0134",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0051",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0057",
+      "foreground_clip": "0143",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0052",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0058",
+      "foreground_clip": "0149",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0053",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0059",
+      "foreground_clip": "0171",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0054",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0060",
+      "foreground_clip": "0195",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0055",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0061",
+      "foreground_clip": "0237",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0056",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0062",
+      "foreground_clip": "0240",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0057",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0063",
+      "foreground_clip": "0272",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0058",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0064",
+      "foreground_clip": "0308",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0059",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0065",
+      "foreground_clip": "0330",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0060",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0066",
+      "foreground_clip": "0347",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0061",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0067",
+      "foreground_clip": "0403",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0062",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0068",
+      "foreground_clip": "0409",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0063",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0069",
+      "foreground_clip": "0431",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0064",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0070",
+      "foreground_clip": "0446",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0065",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0071",
+      "foreground_clip": "0474",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0066",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0072",
+      "foreground_clip": "0001",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0067",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0073",
+      "foreground_clip": "0033",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0068",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0074",
+      "foreground_clip": "0039",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0069",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0075",
+      "foreground_clip": "0044",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0070",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0076",
+      "foreground_clip": "0076",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0071",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0077",
+      "foreground_clip": "0092",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0072",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0078",
+      "foreground_clip": "0098",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0073",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0079",
+      "foreground_clip": "0106",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0074",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0080",
+      "foreground_clip": "0134",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0075",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0081",
+      "foreground_clip": "0143",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0076",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0082",
+      "foreground_clip": "0149",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0077",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0083",
+      "foreground_clip": "0171",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0078",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0084",
+      "foreground_clip": "0195",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0079",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0085",
+      "foreground_clip": "0237",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0080",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0086",
+      "foreground_clip": "0240",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0081",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0087",
+      "foreground_clip": "0272",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0082",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0088",
+      "foreground_clip": "0308",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0083",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0089",
+      "foreground_clip": "0330",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0084",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0090",
+      "foreground_clip": "0347",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0085",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0091",
+      "foreground_clip": "0403",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0086",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0092",
+      "foreground_clip": "0409",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0087",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0093",
+      "foreground_clip": "0431",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0088",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0094",
+      "foreground_clip": "0446",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0089",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0095",
+      "foreground_clip": "0474",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0090",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0096",
+      "foreground_clip": "0001",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0091",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0097",
+      "foreground_clip": "0033",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0092",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0098",
+      "foreground_clip": "0039",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0093",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0099",
+      "foreground_clip": "0044",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0094",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0100",
+      "foreground_clip": "0076",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0095",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0101",
+      "foreground_clip": "0092",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0096",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0102",
+      "foreground_clip": "0098",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0097",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0103",
+      "foreground_clip": "0106",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0098",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0104",
+      "foreground_clip": "0134",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0099",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0105",
+      "foreground_clip": "0143",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0100",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0106",
+      "foreground_clip": "0149",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0101",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0107",
+      "foreground_clip": "0171",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0102",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0108",
+      "foreground_clip": "0195",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0103",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0109",
+      "foreground_clip": "0237",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0104",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0110",
+      "foreground_clip": "0240",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0105",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0111",
+      "foreground_clip": "0272",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0106",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0112",
+      "foreground_clip": "0308",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0107",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0113",
+      "foreground_clip": "0330",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0108",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0114",
+      "foreground_clip": "0347",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0109",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0115",
+      "foreground_clip": "0403",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0110",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0116",
+      "foreground_clip": "0409",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0111",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0117",
+      "foreground_clip": "0431",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0112",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0118",
+      "foreground_clip": "0446",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0113",
+      "level": 0,
+      "condition": "noise",
+      "param": null,
+      "target_degradation": null,
+      "source_clip": "0119",
+      "foreground_clip": "0474",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0114",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0006",
+      "foreground_clip": "0098",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0115",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0007",
+      "foreground_clip": "0106",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0116",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0008",
+      "foreground_clip": "0134",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0117",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0009",
+      "foreground_clip": "0143",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0118",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0010",
+      "foreground_clip": "0149",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0119",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0011",
+      "foreground_clip": "0171",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0120",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0012",
+      "foreground_clip": "0195",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0121",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0013",
+      "foreground_clip": "0237",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0122",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0014",
+      "foreground_clip": "0240",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0123",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0015",
+      "foreground_clip": "0272",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0124",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0016",
+      "foreground_clip": "0308",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0125",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0017",
+      "foreground_clip": "0330",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0126",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0018",
+      "foreground_clip": "0347",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0127",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0019",
+      "foreground_clip": "0403",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0128",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0020",
+      "foreground_clip": "0409",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0129",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0021",
+      "foreground_clip": "0431",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0130",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0022",
+      "foreground_clip": "0446",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0131",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0023",
+      "foreground_clip": "0474",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0132",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0024",
+      "foreground_clip": "0001",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0133",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0025",
+      "foreground_clip": "0033",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0134",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0026",
+      "foreground_clip": "0039",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0135",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0027",
+      "foreground_clip": "0044",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0136",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0028",
+      "foreground_clip": "0076",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0137",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0029",
+      "foreground_clip": "0092",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0138",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0030",
+      "foreground_clip": "0098",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0139",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0031",
+      "foreground_clip": "0106",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0140",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0032",
+      "foreground_clip": "0134",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0141",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0033",
+      "foreground_clip": "0143",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0142",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0034",
+      "foreground_clip": "0149",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0143",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0035",
+      "foreground_clip": "0171",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0144",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0036",
+      "foreground_clip": "0195",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0145",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0037",
+      "foreground_clip": "0237",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0146",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0038",
+      "foreground_clip": "0240",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0147",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0039",
+      "foreground_clip": "0272",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0148",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0040",
+      "foreground_clip": "0308",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0149",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0041",
+      "foreground_clip": "0330",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0150",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0042",
+      "foreground_clip": "0347",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0151",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0043",
+      "foreground_clip": "0403",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0152",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0044",
+      "foreground_clip": "0409",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0153",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0045",
+      "foreground_clip": "0431",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0154",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0046",
+      "foreground_clip": "0446",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0155",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0047",
+      "foreground_clip": "0474",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0156",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0048",
+      "foreground_clip": "0001",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0157",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0049",
+      "foreground_clip": "0033",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0158",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0050",
+      "foreground_clip": "0039",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0159",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0051",
+      "foreground_clip": "0044",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0160",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0052",
+      "foreground_clip": "0076",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0161",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0053",
+      "foreground_clip": "0092",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0162",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0054",
+      "foreground_clip": "0098",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0163",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0055",
+      "foreground_clip": "0106",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0164",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0056",
+      "foreground_clip": "0134",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0165",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0057",
+      "foreground_clip": "0143",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0166",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0058",
+      "foreground_clip": "0149",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0167",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0059",
+      "foreground_clip": "0171",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0168",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0060",
+      "foreground_clip": "0195",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0169",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0061",
+      "foreground_clip": "0237",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0170",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0062",
+      "foreground_clip": "0240",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0171",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0063",
+      "foreground_clip": "0272",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0172",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0064",
+      "foreground_clip": "0308",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0173",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0065",
+      "foreground_clip": "0330",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0174",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0066",
+      "foreground_clip": "0347",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0175",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0067",
+      "foreground_clip": "0403",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0176",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0068",
+      "foreground_clip": "0409",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0177",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0069",
+      "foreground_clip": "0431",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0178",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0070",
+      "foreground_clip": "0446",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0179",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0071",
+      "foreground_clip": "0474",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0180",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0072",
+      "foreground_clip": "0001",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0181",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0073",
+      "foreground_clip": "0033",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0182",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0074",
+      "foreground_clip": "0039",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0183",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0075",
+      "foreground_clip": "0044",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0184",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0076",
+      "foreground_clip": "0076",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0185",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0077",
+      "foreground_clip": "0092",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0186",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0078",
+      "foreground_clip": "0098",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0187",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0079",
+      "foreground_clip": "0106",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0188",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0080",
+      "foreground_clip": "0134",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0189",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0081",
+      "foreground_clip": "0143",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0190",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0082",
+      "foreground_clip": "0149",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0191",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0083",
+      "foreground_clip": "0171",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0192",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0084",
+      "foreground_clip": "0195",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0193",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0085",
+      "foreground_clip": "0237",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0194",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0086",
+      "foreground_clip": "0240",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0195",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0087",
+      "foreground_clip": "0272",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0196",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0088",
+      "foreground_clip": "0308",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0197",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0089",
+      "foreground_clip": "0330",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0198",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0090",
+      "foreground_clip": "0347",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0199",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0091",
+      "foreground_clip": "0403",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0200",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0092",
+      "foreground_clip": "0409",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0201",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0093",
+      "foreground_clip": "0431",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0202",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0094",
+      "foreground_clip": "0446",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0203",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0095",
+      "foreground_clip": "0474",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0204",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0096",
+      "foreground_clip": "0001",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0205",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0097",
+      "foreground_clip": "0033",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0206",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0098",
+      "foreground_clip": "0039",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0207",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0099",
+      "foreground_clip": "0044",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0208",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0100",
+      "foreground_clip": "0076",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0209",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0101",
+      "foreground_clip": "0092",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0210",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0102",
+      "foreground_clip": "0098",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0211",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0103",
+      "foreground_clip": "0106",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0212",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0104",
+      "foreground_clip": "0134",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0213",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0105",
+      "foreground_clip": "0143",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0214",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0106",
+      "foreground_clip": "0149",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0215",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0107",
+      "foreground_clip": "0171",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0216",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0108",
+      "foreground_clip": "0195",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0217",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0109",
+      "foreground_clip": "0237",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0218",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0110",
+      "foreground_clip": "0240",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0219",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0111",
+      "foreground_clip": "0272",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0220",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0112",
+      "foreground_clip": "0308",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0221",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0113",
+      "foreground_clip": "0330",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0222",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0114",
+      "foreground_clip": "0347",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0223",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0115",
+      "foreground_clip": "0403",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0224",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0116",
+      "foreground_clip": "0409",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0225",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0117",
+      "foreground_clip": "0431",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0226",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0118",
+      "foreground_clip": "0446",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0227",
+      "level": 1,
+      "condition": "noise",
+      "param": 1.76,
+      "target_degradation": 0.1,
+      "source_clip": "0119",
+      "foreground_clip": "0474",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0228",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0006",
+      "foreground_clip": "0098",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0229",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0007",
+      "foreground_clip": "0106",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0230",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0008",
+      "foreground_clip": "0134",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0231",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0009",
+      "foreground_clip": "0143",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0232",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0010",
+      "foreground_clip": "0149",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0233",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0011",
+      "foreground_clip": "0171",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0234",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0012",
+      "foreground_clip": "0195",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0235",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0013",
+      "foreground_clip": "0237",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0236",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0014",
+      "foreground_clip": "0240",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0237",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0015",
+      "foreground_clip": "0272",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0238",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0016",
+      "foreground_clip": "0308",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0239",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0017",
+      "foreground_clip": "0330",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0240",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0018",
+      "foreground_clip": "0347",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0241",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0019",
+      "foreground_clip": "0403",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0242",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0020",
+      "foreground_clip": "0409",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0243",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0021",
+      "foreground_clip": "0431",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0244",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0022",
+      "foreground_clip": "0446",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0245",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0023",
+      "foreground_clip": "0474",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0246",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0024",
+      "foreground_clip": "0001",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0247",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0025",
+      "foreground_clip": "0033",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0248",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0026",
+      "foreground_clip": "0039",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0249",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0027",
+      "foreground_clip": "0044",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0250",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0028",
+      "foreground_clip": "0076",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0251",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0029",
+      "foreground_clip": "0092",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0252",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0030",
+      "foreground_clip": "0098",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0253",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0031",
+      "foreground_clip": "0106",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0254",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0032",
+      "foreground_clip": "0134",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0255",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0033",
+      "foreground_clip": "0143",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0256",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0034",
+      "foreground_clip": "0149",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0257",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0035",
+      "foreground_clip": "0171",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0258",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0036",
+      "foreground_clip": "0195",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0259",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0037",
+      "foreground_clip": "0237",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0260",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0038",
+      "foreground_clip": "0240",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0261",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0039",
+      "foreground_clip": "0272",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0262",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0040",
+      "foreground_clip": "0308",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0263",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0041",
+      "foreground_clip": "0330",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0264",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0042",
+      "foreground_clip": "0347",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0265",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0043",
+      "foreground_clip": "0403",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0266",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0044",
+      "foreground_clip": "0409",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0267",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0045",
+      "foreground_clip": "0431",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0268",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0046",
+      "foreground_clip": "0446",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0269",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0047",
+      "foreground_clip": "0474",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0270",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0048",
+      "foreground_clip": "0001",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0271",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0049",
+      "foreground_clip": "0033",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0272",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0050",
+      "foreground_clip": "0039",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0273",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0051",
+      "foreground_clip": "0044",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0274",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0052",
+      "foreground_clip": "0076",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0275",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0053",
+      "foreground_clip": "0092",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0276",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0054",
+      "foreground_clip": "0098",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0277",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0055",
+      "foreground_clip": "0106",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0278",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0056",
+      "foreground_clip": "0134",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0279",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0057",
+      "foreground_clip": "0143",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0280",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0058",
+      "foreground_clip": "0149",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0281",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0059",
+      "foreground_clip": "0171",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0282",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0060",
+      "foreground_clip": "0195",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0283",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0061",
+      "foreground_clip": "0237",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0284",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0062",
+      "foreground_clip": "0240",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0285",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0063",
+      "foreground_clip": "0272",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0286",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0064",
+      "foreground_clip": "0308",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0287",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0065",
+      "foreground_clip": "0330",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0288",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0066",
+      "foreground_clip": "0347",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0289",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0067",
+      "foreground_clip": "0403",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0290",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0068",
+      "foreground_clip": "0409",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0291",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0069",
+      "foreground_clip": "0431",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0292",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0070",
+      "foreground_clip": "0446",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0293",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0071",
+      "foreground_clip": "0474",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0294",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0072",
+      "foreground_clip": "0001",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0295",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0073",
+      "foreground_clip": "0033",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0296",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0074",
+      "foreground_clip": "0039",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0297",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0075",
+      "foreground_clip": "0044",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0298",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0076",
+      "foreground_clip": "0076",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0299",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0077",
+      "foreground_clip": "0092",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0300",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0078",
+      "foreground_clip": "0098",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0301",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0079",
+      "foreground_clip": "0106",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0302",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0080",
+      "foreground_clip": "0134",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0303",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0081",
+      "foreground_clip": "0143",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0304",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0082",
+      "foreground_clip": "0149",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0305",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0083",
+      "foreground_clip": "0171",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0306",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0084",
+      "foreground_clip": "0195",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0307",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0085",
+      "foreground_clip": "0237",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0308",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0086",
+      "foreground_clip": "0240",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0309",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0087",
+      "foreground_clip": "0272",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0310",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0088",
+      "foreground_clip": "0308",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0311",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0089",
+      "foreground_clip": "0330",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0312",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0090",
+      "foreground_clip": "0347",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0313",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0091",
+      "foreground_clip": "0403",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0314",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0092",
+      "foreground_clip": "0409",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0315",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0093",
+      "foreground_clip": "0431",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0316",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0094",
+      "foreground_clip": "0446",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0317",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0095",
+      "foreground_clip": "0474",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0318",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0096",
+      "foreground_clip": "0001",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0319",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0097",
+      "foreground_clip": "0033",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0320",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0098",
+      "foreground_clip": "0039",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0321",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0099",
+      "foreground_clip": "0044",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0322",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0100",
+      "foreground_clip": "0076",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0323",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0101",
+      "foreground_clip": "0092",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0324",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0102",
+      "foreground_clip": "0098",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0325",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0103",
+      "foreground_clip": "0106",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0326",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0104",
+      "foreground_clip": "0134",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0327",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0105",
+      "foreground_clip": "0143",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0328",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0106",
+      "foreground_clip": "0149",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0329",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0107",
+      "foreground_clip": "0171",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0330",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0108",
+      "foreground_clip": "0195",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0331",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0109",
+      "foreground_clip": "0237",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0332",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0110",
+      "foreground_clip": "0240",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0333",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0111",
+      "foreground_clip": "0272",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0334",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0112",
+      "foreground_clip": "0308",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0335",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0113",
+      "foreground_clip": "0330",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0336",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0114",
+      "foreground_clip": "0347",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0337",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0115",
+      "foreground_clip": "0403",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0338",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0116",
+      "foreground_clip": "0409",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0339",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0117",
+      "foreground_clip": "0431",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0340",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0118",
+      "foreground_clip": "0446",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0341",
+      "level": 2,
+      "condition": "noise",
+      "param": 3.39,
+      "target_degradation": 0.2,
+      "source_clip": "0119",
+      "foreground_clip": "0474",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0342",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0006",
+      "foreground_clip": "0098",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0343",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0007",
+      "foreground_clip": "0106",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0344",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0008",
+      "foreground_clip": "0134",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0345",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0009",
+      "foreground_clip": "0143",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0346",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0010",
+      "foreground_clip": "0149",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0347",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0011",
+      "foreground_clip": "0171",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0348",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0012",
+      "foreground_clip": "0195",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0349",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0013",
+      "foreground_clip": "0237",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0350",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0014",
+      "foreground_clip": "0240",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0351",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0015",
+      "foreground_clip": "0272",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0352",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0016",
+      "foreground_clip": "0308",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0353",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0017",
+      "foreground_clip": "0330",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0354",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0018",
+      "foreground_clip": "0347",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0355",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0019",
+      "foreground_clip": "0403",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0356",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0020",
+      "foreground_clip": "0409",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0357",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0021",
+      "foreground_clip": "0431",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0358",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0022",
+      "foreground_clip": "0446",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0359",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0023",
+      "foreground_clip": "0474",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0360",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0024",
+      "foreground_clip": "0001",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0361",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0025",
+      "foreground_clip": "0033",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0362",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0026",
+      "foreground_clip": "0039",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0363",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0027",
+      "foreground_clip": "0044",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0364",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0028",
+      "foreground_clip": "0076",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0365",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0029",
+      "foreground_clip": "0092",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0366",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0030",
+      "foreground_clip": "0098",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0367",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0031",
+      "foreground_clip": "0106",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0368",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0032",
+      "foreground_clip": "0134",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0369",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0033",
+      "foreground_clip": "0143",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0370",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0034",
+      "foreground_clip": "0149",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0371",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0035",
+      "foreground_clip": "0171",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0372",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0036",
+      "foreground_clip": "0195",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0373",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0037",
+      "foreground_clip": "0237",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0374",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0038",
+      "foreground_clip": "0240",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0375",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0039",
+      "foreground_clip": "0272",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0376",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0040",
+      "foreground_clip": "0308",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0377",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0041",
+      "foreground_clip": "0330",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0378",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0042",
+      "foreground_clip": "0347",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0379",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0043",
+      "foreground_clip": "0403",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0380",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0044",
+      "foreground_clip": "0409",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0381",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0045",
+      "foreground_clip": "0431",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0382",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0046",
+      "foreground_clip": "0446",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0383",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0047",
+      "foreground_clip": "0474",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0384",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0048",
+      "foreground_clip": "0001",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0385",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0049",
+      "foreground_clip": "0033",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0386",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0050",
+      "foreground_clip": "0039",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0387",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0051",
+      "foreground_clip": "0044",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0388",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0052",
+      "foreground_clip": "0076",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0389",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0053",
+      "foreground_clip": "0092",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0390",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0054",
+      "foreground_clip": "0098",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0391",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0055",
+      "foreground_clip": "0106",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0392",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0056",
+      "foreground_clip": "0134",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0393",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0057",
+      "foreground_clip": "0143",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0394",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0058",
+      "foreground_clip": "0149",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0395",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0059",
+      "foreground_clip": "0171",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0396",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0060",
+      "foreground_clip": "0195",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0397",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0061",
+      "foreground_clip": "0237",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0398",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0062",
+      "foreground_clip": "0240",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0399",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0063",
+      "foreground_clip": "0272",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0400",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0064",
+      "foreground_clip": "0308",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0401",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0065",
+      "foreground_clip": "0330",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0402",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0066",
+      "foreground_clip": "0347",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0403",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0067",
+      "foreground_clip": "0403",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0404",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0068",
+      "foreground_clip": "0409",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0405",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0069",
+      "foreground_clip": "0431",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0406",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0070",
+      "foreground_clip": "0446",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0407",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0071",
+      "foreground_clip": "0474",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0408",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0072",
+      "foreground_clip": "0001",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0409",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0073",
+      "foreground_clip": "0033",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0410",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0074",
+      "foreground_clip": "0039",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0411",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0075",
+      "foreground_clip": "0044",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0412",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0076",
+      "foreground_clip": "0076",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0413",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0077",
+      "foreground_clip": "0092",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0414",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0078",
+      "foreground_clip": "0098",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0415",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0079",
+      "foreground_clip": "0106",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0416",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0080",
+      "foreground_clip": "0134",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0417",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0081",
+      "foreground_clip": "0143",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0418",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0082",
+      "foreground_clip": "0149",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0419",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0083",
+      "foreground_clip": "0171",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0420",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0084",
+      "foreground_clip": "0195",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0421",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0085",
+      "foreground_clip": "0237",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0422",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0086",
+      "foreground_clip": "0240",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0423",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0087",
+      "foreground_clip": "0272",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0424",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0088",
+      "foreground_clip": "0308",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0425",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0089",
+      "foreground_clip": "0330",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0426",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0090",
+      "foreground_clip": "0347",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0427",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0091",
+      "foreground_clip": "0403",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0428",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0092",
+      "foreground_clip": "0409",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0429",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0093",
+      "foreground_clip": "0431",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0430",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0094",
+      "foreground_clip": "0446",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0431",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0095",
+      "foreground_clip": "0474",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0432",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0096",
+      "foreground_clip": "0001",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0433",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0097",
+      "foreground_clip": "0033",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0434",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0098",
+      "foreground_clip": "0039",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0435",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0099",
+      "foreground_clip": "0044",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0436",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0100",
+      "foreground_clip": "0076",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0437",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0101",
+      "foreground_clip": "0092",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0438",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0102",
+      "foreground_clip": "0098",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0439",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0103",
+      "foreground_clip": "0106",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0440",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0104",
+      "foreground_clip": "0134",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0441",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0105",
+      "foreground_clip": "0143",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0442",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0106",
+      "foreground_clip": "0149",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0443",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0107",
+      "foreground_clip": "0171",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0444",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0108",
+      "foreground_clip": "0195",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0445",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0109",
+      "foreground_clip": "0237",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0446",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0110",
+      "foreground_clip": "0240",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0447",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0111",
+      "foreground_clip": "0272",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0448",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0112",
+      "foreground_clip": "0308",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0449",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0113",
+      "foreground_clip": "0330",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0450",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0114",
+      "foreground_clip": "0347",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0451",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0115",
+      "foreground_clip": "0403",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0452",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0116",
+      "foreground_clip": "0409",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0453",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0117",
+      "foreground_clip": "0431",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0454",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0118",
+      "foreground_clip": "0446",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0455",
+      "level": 3,
+      "condition": "noise",
+      "param": 5.37,
+      "target_degradation": 0.3,
+      "source_clip": "0119",
+      "foreground_clip": "0474",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0456",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0006",
+      "foreground_clip": "0098",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0457",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0007",
+      "foreground_clip": "0106",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0458",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0008",
+      "foreground_clip": "0134",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0459",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0009",
+      "foreground_clip": "0143",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0460",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0010",
+      "foreground_clip": "0149",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0461",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0011",
+      "foreground_clip": "0171",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0462",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0012",
+      "foreground_clip": "0195",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0463",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0013",
+      "foreground_clip": "0237",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0464",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0014",
+      "foreground_clip": "0240",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0465",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0015",
+      "foreground_clip": "0272",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0466",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0016",
+      "foreground_clip": "0308",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0467",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0017",
+      "foreground_clip": "0330",
+      "background_category": "Mountain"
+    },
+    {
+      "clip": "0468",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0018",
+      "foreground_clip": "0347",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0469",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0019",
+      "foreground_clip": "0403",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0470",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0020",
+      "foreground_clip": "0409",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0471",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0021",
+      "foreground_clip": "0431",
+      "background_category": "Office"
+    },
+    {
+      "clip": "0472",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0022",
+      "foreground_clip": "0446",
+      "background_category": "home_office"
+    },
+    {
+      "clip": "0473",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0023",
+      "foreground_clip": "0474",
+      "background_category": "Room"
+    },
+    {
+      "clip": "0474",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0024",
+      "foreground_clip": "0001",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0475",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0025",
+      "foreground_clip": "0033",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0476",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0026",
+      "foreground_clip": "0039",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0477",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0027",
+      "foreground_clip": "0044",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0478",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0028",
+      "foreground_clip": "0076",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0479",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0029",
+      "foreground_clip": "0092",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0480",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0030",
+      "foreground_clip": "0098",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0481",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0031",
+      "foreground_clip": "0106",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0482",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0032",
+      "foreground_clip": "0134",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0483",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0033",
+      "foreground_clip": "0143",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0484",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0034",
+      "foreground_clip": "0149",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0485",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0035",
+      "foreground_clip": "0171",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0486",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0036",
+      "foreground_clip": "0195",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0487",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0037",
+      "foreground_clip": "0237",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0488",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0038",
+      "foreground_clip": "0240",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0489",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0039",
+      "foreground_clip": "0272",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0490",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0040",
+      "foreground_clip": "0308",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0491",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0041",
+      "foreground_clip": "0330",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0492",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0042",
+      "foreground_clip": "0347",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0493",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0043",
+      "foreground_clip": "0403",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0494",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0044",
+      "foreground_clip": "0409",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0495",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0045",
+      "foreground_clip": "0431",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0496",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0046",
+      "foreground_clip": "0446",
+      "background_category": "livingroom"
+    },
+    {
+      "clip": "0497",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0047",
+      "foreground_clip": "0474",
+      "background_category": "VN_Street"
+    },
+    {
+      "clip": "0498",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0048",
+      "foreground_clip": "0001",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0499",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0049",
+      "foreground_clip": "0033",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0500",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0050",
+      "foreground_clip": "0039",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0501",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0051",
+      "foreground_clip": "0044",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0502",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0052",
+      "foreground_clip": "0076",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0503",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0053",
+      "foreground_clip": "0092",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0504",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0054",
+      "foreground_clip": "0098",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0505",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0055",
+      "foreground_clip": "0106",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0506",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0056",
+      "foreground_clip": "0134",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0507",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0057",
+      "foreground_clip": "0143",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0508",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0058",
+      "foreground_clip": "0149",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0509",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0059",
+      "foreground_clip": "0171",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0510",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0060",
+      "foreground_clip": "0195",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0511",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0061",
+      "foreground_clip": "0237",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0512",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0062",
+      "foreground_clip": "0240",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0513",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0063",
+      "foreground_clip": "0272",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0514",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0064",
+      "foreground_clip": "0308",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0515",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0065",
+      "foreground_clip": "0330",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0516",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0066",
+      "foreground_clip": "0347",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0517",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0067",
+      "foreground_clip": "0403",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0518",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0068",
+      "foreground_clip": "0409",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0519",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0069",
+      "foreground_clip": "0431",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0520",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0070",
+      "foreground_clip": "0446",
+      "background_category": "kitchen"
+    },
+    {
+      "clip": "0521",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0071",
+      "foreground_clip": "0474",
+      "background_category": "Sky"
+    },
+    {
+      "clip": "0522",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0072",
+      "foreground_clip": "0001",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0523",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0073",
+      "foreground_clip": "0033",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0524",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0074",
+      "foreground_clip": "0039",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0525",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0075",
+      "foreground_clip": "0044",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0526",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0076",
+      "foreground_clip": "0076",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0527",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0077",
+      "foreground_clip": "0092",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0528",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0078",
+      "foreground_clip": "0098",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0529",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0079",
+      "foreground_clip": "0106",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0530",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0080",
+      "foreground_clip": "0134",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0531",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0081",
+      "foreground_clip": "0143",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0532",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0082",
+      "foreground_clip": "0149",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0533",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0083",
+      "foreground_clip": "0171",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0534",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0084",
+      "foreground_clip": "0195",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0535",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0085",
+      "foreground_clip": "0237",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0536",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0086",
+      "foreground_clip": "0240",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0537",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0087",
+      "foreground_clip": "0272",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0538",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0088",
+      "foreground_clip": "0308",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0539",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0089",
+      "foreground_clip": "0330",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0540",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0090",
+      "foreground_clip": "0347",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0541",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0091",
+      "foreground_clip": "0403",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0542",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0092",
+      "foreground_clip": "0409",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0543",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0093",
+      "foreground_clip": "0431",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0544",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0094",
+      "foreground_clip": "0446",
+      "background_category": "bedroom"
+    },
+    {
+      "clip": "0545",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0095",
+      "foreground_clip": "0474",
+      "background_category": "roomwall"
+    },
+    {
+      "clip": "0546",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0096",
+      "foreground_clip": "0001",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0547",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0097",
+      "foreground_clip": "0033",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0548",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0098",
+      "foreground_clip": "0039",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0549",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0099",
+      "foreground_clip": "0044",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0550",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0100",
+      "foreground_clip": "0076",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0551",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0101",
+      "foreground_clip": "0092",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0552",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0102",
+      "foreground_clip": "0098",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0553",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0103",
+      "foreground_clip": "0106",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0554",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0104",
+      "foreground_clip": "0134",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0555",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0105",
+      "foreground_clip": "0143",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0556",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0106",
+      "foreground_clip": "0149",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0557",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0107",
+      "foreground_clip": "0171",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0558",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0108",
+      "foreground_clip": "0195",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0559",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0109",
+      "foreground_clip": "0237",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0560",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0110",
+      "foreground_clip": "0240",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0561",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0111",
+      "foreground_clip": "0272",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0562",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0112",
+      "foreground_clip": "0308",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0563",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0113",
+      "foreground_clip": "0330",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0564",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0114",
+      "foreground_clip": "0347",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0565",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0115",
+      "foreground_clip": "0403",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0566",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0116",
+      "foreground_clip": "0409",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0567",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0117",
+      "foreground_clip": "0431",
+      "background_category": "Beach"
+    },
+    {
+      "clip": "0568",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0118",
+      "foreground_clip": "0446",
+      "background_category": "bathroom"
+    },
+    {
+      "clip": "0569",
+      "level": 4,
+      "condition": "noise",
+      "param": 7.45,
+      "target_degradation": 0.4,
+      "source_clip": "0119",
+      "foreground_clip": "0474",
+      "background_category": "Beach"
+    }
+  ]
+}

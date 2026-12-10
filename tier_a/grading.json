@@ -1,0 +1,264 @@
+{
+  "config": {
+    "seed": 0,
+    "n_bins": 32,
+    "short_side": 256,
+    "channels": [
+      "R",
+      "G",
+      "B",
+      "grad"
+    ],
+    "grad_binning": "log1p",
+    "weighting": "colour 0.50 / clutter 0.50",
+    "n_bands": 5,
+    "reference": "BackgroundVideosTrain.tar",
+    "reference_clips": 3117,
+    "reference_samples": 3117,
+    "samples_per_category": 138,
+    "bootstrap_rounds": 200,
+    "metric": "mean 1-D Wasserstein-1 over channel histograms, in bin units"
+  },
+  "ordering_near_to_far": [
+    "Room",
+    "home_office",
+    "Mountain",
+    "Office",
+    "livingroom",
+    "VN_Street",
+    "kitchen",
+    "Sky",
+    "roomwall",
+    "bedroom",
+    "Beach",
+    "bathroom"
+  ],
+  "bands": [
+    {
+      "level": 1,
+      "members": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "mean_distance": 0.8763,
+      "min_distance": 0.7076,
+      "max_distance": 1.0251
+    },
+    {
+      "level": 2,
+      "members": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "mean_distance": 1.3276,
+      "min_distance": 1.3217,
+      "max_distance": 1.3336,
+      "gap_from_previous": 0.4513
+    },
+    {
+      "level": 3,
+      "members": [
+        "kitchen",
+        "Sky"
+      ],
+      "mean_distance": 1.724,
+      "min_distance": 1.6618,
+      "max_distance": 1.7862,
+      "gap_from_previous": 0.3964
+    },
+    {
+      "level": 4,
+      "members": [
+        "roomwall",
+        "bedroom"
+      ],
+      "mean_distance": 2.0607,
+      "min_distance": 2.0504,
+      "max_distance": 2.0711,
+      "gap_from_previous": 0.3367
+    },
+    {
+      "level": 5,
+      "members": [
+        "Beach",
+        "bathroom"
+      ],
+      "mean_distance": 2.9005,
+      "min_distance": 2.8472,
+      "max_distance": 2.9537,
+      "gap_from_previous": 0.8398
+    }
+  ],
+  "categories": {
+    "Beach": {
+      "distance": 2.8472,
+      "bootstrap_mean": 2.8522,
+      "bootstrap_std": 0.144,
+      "per_channel": {
+        "R": 2.7869,
+        "G": 4.1925,
+        "B": 6.382,
+        "grad": 1.2407,
+        "_colour_mean": 4.4538
+      },
+      "images_available": 175,
+      "images_sampled": 138
+    },
+    "Mountain": {
+      "distance": 0.9803,
+      "bootstrap_mean": 1.0148,
+      "bootstrap_std": 0.0828,
+      "per_channel": {
+        "R": 0.3469,
+        "G": 1.4207,
+        "B": 3.1661,
+        "grad": 0.316,
+        "_colour_mean": 1.6446
+      },
+      "images_available": 158,
+      "images_sampled": 138
+    },
+    "Office": {
+      "distance": 1.0251,
+      "bootstrap_mean": 1.0433,
+      "bootstrap_std": 0.1014,
+      "per_channel": {
+        "R": 1.5447,
+        "G": 0.9156,
+        "B": 0.7436,
+        "grad": 0.9823,
+        "_colour_mean": 1.068
+      },
+      "images_available": 582,
+      "images_sampled": 138
+    },
+    "Room": {
+      "distance": 0.7076,
+      "bootstrap_mean": 0.7648,
+      "bootstrap_std": 0.1088,
+      "per_channel": {
+        "R": 1.9409,
+        "G": 0.4913,
+        "B": 0.1715,
+        "grad": 0.5473,
+        "_colour_mean": 0.8679
+      },
+      "images_available": 989,
+      "images_sampled": 138
+    },
+    "Sky": {
+      "distance": 1.7862,
+      "bootstrap_mean": 1.7997,
+      "bootstrap_std": 0.1426,
+      "per_channel": {
+        "R": 0.805,
+        "G": 1.4216,
+        "B": 3.7549,
+        "grad": 1.5785,
+        "_colour_mean": 1.9939
+      },
+      "images_available": 207,
+      "images_sampled": 138
+    },
+    "VN_Street": {
+      "distance": 1.3336,
+      "bootstrap_mean": 1.334,
+      "bootstrap_std": 0.1515,
+      "per_channel": {
+        "R": 0.9889,
+        "G": 1.2662,
+        "B": 1.8452,
+        "grad": 1.3004,
+        "_colour_mean": 1.3668
+      },
+      "images_available": 138,
+      "images_sampled": 138
+    },
+    "bathroom": {
+      "distance": 2.9537,
+      "bootstrap_mean": 2.9578,
+      "bootstrap_std": 0.1366,
+      "per_channel": {
+        "R": 4.3259,
+        "G": 3.2087,
+        "B": 2.943,
+        "grad": 2.415,
+        "_colour_mean": 3.4925
+      },
+      "images_available": 457,
+      "images_sampled": 138
+    },
+    "bedroom": {
+      "distance": 2.0711,
+      "bootstrap_mean": 2.0803,
+      "bootstrap_std": 0.1458,
+      "per_channel": {
+        "R": 3.962,
+        "G": 2.4564,
+        "B": 2.1079,
+        "grad": 1.3001,
+        "_colour_mean": 2.8421
+      },
+      "images_available": 467,
+      "images_sampled": 138
+    },
+    "home_office": {
+      "distance": 0.7924,
+      "bootstrap_mean": 0.8447,
+      "bootstrap_std": 0.087,
+      "per_channel": {
+        "R": 1.2832,
+        "G": 0.4845,
+        "B": 0.2704,
+        "grad": 0.9054,
+        "_colour_mean": 0.6794
+      },
+      "images_available": 332,
+      "images_sampled": 138
+    },
+    "kitchen": {
+      "distance": 1.6618,
+      "bootstrap_mean": 1.6626,
+      "bootstrap_std": 0.0985,
+      "per_channel": {
+        "R": 3.9735,
+        "G": 1.8881,
+        "B": 1.4401,
+        "grad": 0.8898,
+        "_colour_mean": 2.4339
+      },
+      "images_available": 483,
+      "images_sampled": 138
+    },
+    "livingroom": {
+      "distance": 1.3217,
+      "bootstrap_mean": 1.3468,
+      "bootstrap_std": 0.128,
+      "per_channel": {
+        "R": 3.115,
+        "G": 1.3834,
+        "B": 1.0156,
+        "grad": 0.8054,
+        "_colour_mean": 1.838
+      },
+      "images_available": 386,
+      "images_sampled": 138
+    },
+    "roomwall": {
+      "distance": 2.0504,
+      "bootstrap_mean": 2.0435,
+      "bootstrap_std": 0.1781,
+      "per_channel": {
+        "R": 3.6549,
+        "G": 1.9903,
+        "B": 1.7719,
+        "grad": 1.6284,
+        "_colour_mean": 2.4724
+      },
+      "images_available": 321,
+      "images_sampled": 138
+    }
+  }
+}

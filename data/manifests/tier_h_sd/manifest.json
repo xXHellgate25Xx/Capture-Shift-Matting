@@ -1,0 +1,1623 @@
+{
+  "subset": "videomatte_static",
+  "resize": [
+    512,
+    288
+  ],
+  "num_frames": 100,
+  "clips_per_level": 24,
+  "grading": "D:\\Bach_Khoa\\Thac_si\\RVM-TTT\\tier_a\\grading.json",
+  "generator": "D:\\Bach_Khoa\\Thac_si\\RVM-TTT\\evaluation\\generate_videomatte_with_background_image.py",
+  "foreground_pool": "heldout_unused",
+  "seed": 1,
+  "clips": [
+    {
+      "clip": "0000",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0015",
+      "background_file": "Office__0019.jpg",
+      "background_category": "Office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0001",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0020",
+      "background_file": "home_office__0013.jpg",
+      "background_category": "home_office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0002",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0065",
+      "background_file": "Mountain__0014.jpg",
+      "background_category": "Mountain",
+      "num_frames": 100
+    },
+    {
+      "clip": "0003",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0081",
+      "background_file": "Office__0023.jpg",
+      "background_category": "Office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0004",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0112",
+      "background_file": "Mountain__0022.jpg",
+      "background_category": "Mountain",
+      "num_frames": 100
+    },
+    {
+      "clip": "0005",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0137",
+      "background_file": "Room__0016.jpg",
+      "background_category": "Room",
+      "num_frames": 100
+    },
+    {
+      "clip": "0006",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0192",
+      "background_file": "Office__0003.jpg",
+      "background_category": "Office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0007",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0198",
+      "background_file": "home_office__0021.jpg",
+      "background_category": "home_office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0008",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0243",
+      "background_file": "Mountain__0006.jpg",
+      "background_category": "Mountain",
+      "num_frames": 100
+    },
+    {
+      "clip": "0009",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0247",
+      "background_file": "Mountain__0010.jpg",
+      "background_category": "Mountain",
+      "num_frames": 100
+    },
+    {
+      "clip": "0010",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0266",
+      "background_file": "Room__0004.jpg",
+      "background_category": "Room",
+      "num_frames": 100
+    },
+    {
+      "clip": "0011",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0282",
+      "background_file": "home_office__0009.jpg",
+      "background_category": "home_office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0012",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0291",
+      "background_file": "Mountain__0018.jpg",
+      "background_category": "Mountain",
+      "num_frames": 100
+    },
+    {
+      "clip": "0013",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0296",
+      "background_file": "home_office__0017.jpg",
+      "background_category": "home_office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0014",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0301",
+      "background_file": "Room__0012.jpg",
+      "background_category": "Room",
+      "num_frames": 100
+    },
+    {
+      "clip": "0015",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0305",
+      "background_file": "Room__0008.jpg",
+      "background_category": "Room",
+      "num_frames": 100
+    },
+    {
+      "clip": "0016",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0311",
+      "background_file": "Office__0011.jpg",
+      "background_category": "Office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0017",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0316",
+      "background_file": "Mountain__0002.jpg",
+      "background_category": "Mountain",
+      "num_frames": 100
+    },
+    {
+      "clip": "0018",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0361",
+      "background_file": "home_office__0001.jpg",
+      "background_category": "home_office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0019",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0375",
+      "background_file": "Room__0020.jpg",
+      "background_category": "Room",
+      "num_frames": 100
+    },
+    {
+      "clip": "0020",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0404",
+      "background_file": "Office__0015.jpg",
+      "background_category": "Office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0021",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0410",
+      "background_file": "Office__0007.jpg",
+      "background_category": "Office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0022",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0455",
+      "background_file": "home_office__0005.jpg",
+      "background_category": "home_office",
+      "num_frames": 100
+    },
+    {
+      "clip": "0023",
+      "level": 1,
+      "band_categories": [
+        "Room",
+        "home_office",
+        "Mountain",
+        "Office"
+      ],
+      "band_mean_distance": 0.8763,
+      "foreground_clip": "0460",
+      "background_file": "Room__0000.jpg",
+      "background_category": "Room",
+      "num_frames": 100
+    },
+    {
+      "clip": "0024",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0015",
+      "background_file": "VN_Street__0009.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0025",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0020",
+      "background_file": "livingroom__0006.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0026",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0065",
+      "background_file": "livingroom__0018.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0027",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0081",
+      "background_file": "VN_Street__0011.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0028",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0112",
+      "background_file": "livingroom__0022.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0029",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0137",
+      "background_file": "VN_Street__0021.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0030",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0192",
+      "background_file": "VN_Street__0001.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0031",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0198",
+      "background_file": "livingroom__0010.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0032",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0243",
+      "background_file": "livingroom__0014.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0033",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0247",
+      "background_file": "livingroom__0016.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0034",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0266",
+      "background_file": "VN_Street__0015.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0035",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0282",
+      "background_file": "livingroom__0004.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0036",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0291",
+      "background_file": "livingroom__0020.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0037",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0296",
+      "background_file": "livingroom__0008.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0038",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0301",
+      "background_file": "VN_Street__0019.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0039",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0305",
+      "background_file": "VN_Street__0017.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0040",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0311",
+      "background_file": "VN_Street__0005.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0041",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0316",
+      "background_file": "livingroom__0012.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0042",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0361",
+      "background_file": "livingroom__0000.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0043",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0375",
+      "background_file": "VN_Street__0023.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0044",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0404",
+      "background_file": "VN_Street__0007.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0045",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0410",
+      "background_file": "VN_Street__0003.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0046",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0455",
+      "background_file": "livingroom__0002.jpg",
+      "background_category": "livingroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0047",
+      "level": 2,
+      "band_categories": [
+        "livingroom",
+        "VN_Street"
+      ],
+      "band_mean_distance": 1.3276,
+      "foreground_clip": "0460",
+      "background_file": "VN_Street__0013.jpg",
+      "background_category": "VN_Street",
+      "num_frames": 100
+    },
+    {
+      "clip": "0048",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0015",
+      "background_file": "Sky__0009.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0049",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0020",
+      "background_file": "kitchen__0006.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0050",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0065",
+      "background_file": "kitchen__0018.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0051",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0081",
+      "background_file": "Sky__0011.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0052",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0112",
+      "background_file": "kitchen__0022.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0053",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0137",
+      "background_file": "Sky__0021.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0054",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0192",
+      "background_file": "Sky__0001.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0055",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0198",
+      "background_file": "kitchen__0010.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0056",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0243",
+      "background_file": "kitchen__0014.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0057",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0247",
+      "background_file": "kitchen__0016.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0058",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0266",
+      "background_file": "Sky__0015.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0059",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0282",
+      "background_file": "kitchen__0004.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0060",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0291",
+      "background_file": "kitchen__0020.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0061",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0296",
+      "background_file": "kitchen__0008.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0062",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0301",
+      "background_file": "Sky__0019.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0063",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0305",
+      "background_file": "Sky__0017.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0064",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0311",
+      "background_file": "Sky__0005.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0065",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0316",
+      "background_file": "kitchen__0012.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0066",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0361",
+      "background_file": "kitchen__0000.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0067",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0375",
+      "background_file": "Sky__0023.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0068",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0404",
+      "background_file": "Sky__0007.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0069",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0410",
+      "background_file": "Sky__0003.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0070",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0455",
+      "background_file": "kitchen__0002.jpg",
+      "background_category": "kitchen",
+      "num_frames": 100
+    },
+    {
+      "clip": "0071",
+      "level": 3,
+      "band_categories": [
+        "kitchen",
+        "Sky"
+      ],
+      "band_mean_distance": 1.724,
+      "foreground_clip": "0460",
+      "background_file": "Sky__0013.jpg",
+      "background_category": "Sky",
+      "num_frames": 100
+    },
+    {
+      "clip": "0072",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0015",
+      "background_file": "roomwall__0008.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0073",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0020",
+      "background_file": "bedroom__0007.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0074",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0065",
+      "background_file": "bedroom__0019.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0075",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0081",
+      "background_file": "roomwall__0010.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0076",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0112",
+      "background_file": "bedroom__0023.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0077",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0137",
+      "background_file": "roomwall__0020.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0078",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0192",
+      "background_file": "roomwall__0000.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0079",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0198",
+      "background_file": "bedroom__0011.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0080",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0243",
+      "background_file": "bedroom__0015.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0081",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0247",
+      "background_file": "bedroom__0017.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0082",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0266",
+      "background_file": "roomwall__0014.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0083",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0282",
+      "background_file": "bedroom__0005.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0084",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0291",
+      "background_file": "bedroom__0021.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0085",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0296",
+      "background_file": "bedroom__0009.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0086",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0301",
+      "background_file": "roomwall__0018.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0087",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0305",
+      "background_file": "roomwall__0016.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0088",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0311",
+      "background_file": "roomwall__0004.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0089",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0316",
+      "background_file": "bedroom__0013.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0090",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0361",
+      "background_file": "bedroom__0001.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0091",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0375",
+      "background_file": "roomwall__0022.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0092",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0404",
+      "background_file": "roomwall__0006.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0093",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0410",
+      "background_file": "roomwall__0002.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0094",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0455",
+      "background_file": "bedroom__0003.jpg",
+      "background_category": "bedroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0095",
+      "level": 4,
+      "band_categories": [
+        "roomwall",
+        "bedroom"
+      ],
+      "band_mean_distance": 2.0607,
+      "foreground_clip": "0460",
+      "background_file": "roomwall__0012.jpg",
+      "background_category": "roomwall",
+      "num_frames": 100
+    },
+    {
+      "clip": "0096",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0015",
+      "background_file": "Beach__0008.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0097",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0020",
+      "background_file": "bathroom__0007.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0098",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0065",
+      "background_file": "bathroom__0019.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0099",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0081",
+      "background_file": "Beach__0010.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0100",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0112",
+      "background_file": "bathroom__0023.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0101",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0137",
+      "background_file": "Beach__0020.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0102",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0192",
+      "background_file": "Beach__0000.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0103",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0198",
+      "background_file": "bathroom__0011.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0104",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0243",
+      "background_file": "bathroom__0015.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0105",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0247",
+      "background_file": "bathroom__0017.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0106",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0266",
+      "background_file": "Beach__0014.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0107",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0282",
+      "background_file": "bathroom__0005.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0108",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0291",
+      "background_file": "bathroom__0021.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0109",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0296",
+      "background_file": "bathroom__0009.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0110",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0301",
+      "background_file": "Beach__0018.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0111",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0305",
+      "background_file": "Beach__0016.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0112",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0311",
+      "background_file": "Beach__0004.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0113",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0316",
+      "background_file": "bathroom__0013.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0114",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0361",
+      "background_file": "bathroom__0001.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0115",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0375",
+      "background_file": "Beach__0022.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0116",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0404",
+      "background_file": "Beach__0006.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0117",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0410",
+      "background_file": "Beach__0002.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    },
+    {
+      "clip": "0118",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0455",
+      "background_file": "bathroom__0003.jpg",
+      "background_category": "bathroom",
+      "num_frames": 100
+    },
+    {
+      "clip": "0119",
+      "level": 5,
+      "band_categories": [
+        "Beach",
+        "bathroom"
+      ],
+      "band_mean_distance": 2.9005,
+      "foreground_clip": "0460",
+      "background_file": "Beach__0012.jpg",
+      "background_category": "Beach",
+      "num_frames": 100
+    }
+  ]
+}
