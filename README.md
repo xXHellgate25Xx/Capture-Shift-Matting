@@ -51,7 +51,7 @@ tier_a/       benchmark and experiment scripts (run from inside this folder)
 analysis/     tables and statistics (s2_tables.py, s2_latex.py, s32_full.py, s33_h264.py), measurements
               and figures (s24_*, s25_*, s35_*, figures/)
 data/
-  backgrounds/  the 120 background photographs: Flickr id, page, licence, author (no images)
+  backgrounds/  the 240 staged backgrounds (Flickr id, page, licence, author; no images), downloader
   manifests/    manifests of every clean set and ladder (clip ids, levels, parameters; no images)
 patches/      a one-line NumPy fix to RVM's evaluate_lr.py
 ```
@@ -90,13 +90,26 @@ Every script has `--help`. Several defaults point to the authors' Windows folder
 
 - **Foregrounds:** VideoMatte240K, JPEG SD (from the BGMv2 authors). `tier_a/foreground_partition.json`
   fixes which clips are held out from all training.
-- **Backgrounds:** 120 photographs from the Typical Conference Backgrounds (TCB) collection
-  (Do-Minh et al., ISDS 2024), originally published on Flickr. Most are "all rights reserved",
-  so we redistribute neither the photographs nor any composite built from them.
-  `data/backgrounds/tcb_benchmark_backgrounds.csv` lists, for each background file used by the
-  benchmark: the Flickr photo id, page, short link, licence and author, the TCB category archive
-  and member it came from, and which clean set uses it. Four photographs are no longer on Flickr
-  (marked `gone`). TODO(authors): how to obtain the TCB category archives.
+- **Backgrounds:** photographs from the Typical Conference Backgrounds (TCB) collection
+  (Do-Minh et al., ISDS 2024), crawled from Flickr. Most are "all rights reserved", so we
+  redistribute neither the photographs nor any composite built from them.
+  `data/backgrounds/benchmark_backgrounds.csv` lists all 240 staged background files (120 for
+  `tier_a_sd`, 120 for `tier_h_sd`; 234 distinct photos): the Flickr photo id and short link, the
+  exact file the crawl saved (TCB member name), its md5 and size, a 16x9 grey thumbnail of it, the
+  licence and author as Flickr reported them on 2026-12-12, and the clips that use it.
+  `data/backgrounds/download_backgrounds.py` (standard library; Pillow for the check; no API key)
+  fetches each file from Flickr, checks it against the thumbnail and writes it under its staged
+  name; `build_spectrum.py --staged-backgrounds` then rebuilds the clean composites.
+  **The rebuilt composites are close to ours, not identical.** Flickr re-encodes its files and
+  serves some only at 1024 px, so just 31 of the 240 downloads matched our md5. Against the
+  background frames of our own composites at 512x288, the 137 photos the results use that Flickr
+  still serves as we used them differ by 0.7 grey levels on average (at most 2.3 of 255). Three
+  photos that Flickr now serves upright are turned back by the script.
+- **Licences** of the 143 photos the results use (120 for Pool A and the pilot, 24 for set H, one
+  shared): 119 "all rights reserved", 9 CC BY-NC-ND, 6 CC BY, 2 CC BY-NC-SA, 2 CC BY-NC, and 5 gone
+  from Flickr. One more (photo 22439542856, Pool A clip 0024) has been replaced on Flickr by an
+  edited version, which the script reports as DIFFERENT. The six clips that use these photos
+  (Pool A 0022, 0024, 0030, 0062, 0087; set H 0095) cannot be rebuilt as we used them.
 - **Manifests:** `data/manifests/` holds the manifest of every clean set (`tier_a_sd`: 120 clips =
   24 foregrounds x 5 background bands; `tier_h_sd`: 24 held-out foregrounds) and of every ladder
   (`tier_a_capture`: the 24 Tier-A clips; `full_capture`: all 114 evaluation clips, "Pool A";
@@ -108,12 +121,17 @@ Every script has `--help`. Several defaults point to the authors' Windows folder
 
 All commands run from `RobustVideoMatting/tier_a`. `$D` is a data folder.
 
-1. **Clean composites** (`tier_a_sd`, 512x288, 100 frames per clip):
+1. **Backgrounds and clean composites** (`tier_a_sd`, `tier_h_sd`; 512x288, 100 frames per clip):
    ```
-   python build_spectrum.py --grading grading.json --videomatte <VideoMatte240K_JPEG_SD.tar> \
-       --tcb-dir <TCB category archives> --out $D/tier_a_sd --resize 512 288
+   python ../data/backgrounds/download_backgrounds.py --out $D/backgrounds_staged
+   python build_spectrum.py --staged-backgrounds $D/backgrounds_staged/tier_a_sd \
+       --videomatte <VideoMatte240K_JPEG_SD.tar> --out $D/tier_a_sd --resize 512 288
+   python build_spectrum.py --staged-backgrounds $D/backgrounds_staged/tier_h_sd \
+       --videomatte <VideoMatte240K_JPEG_SD.tar> --out $D/tier_h_sd --resize 512 288 \
+       --foreground-pool heldout_unused --seed 1
    ```
-   Set H (`tier_h_sd`) uses `--foreground-pool heldout_unused --seed 1`.
+   (With the full TCB category archives, `--tcb-dir <archives>` replaces `--staged-backgrounds`
+   and draws the same files: the staging is seeded by `--seed`.)
 2. **Ladders.** The calibrated parameters are in `capture_levels.json` (blur, noise, JPEG) and
    `capture_levels_h264.json` (H.264); re-running `--mode calibrate` re-derives them.
    ```

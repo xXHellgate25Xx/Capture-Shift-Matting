@@ -247,6 +247,26 @@ def stage_backgrounds(tcb_dir: str, categories: List[str], count: int, dest: str
     return written
 
 
+def copy_staged_backgrounds(src_dir: str, count: int, dest: str) -> List[str]:
+    """Use backgrounds staged earlier (e.g. by data/backgrounds/download_backgrounds.py).
+
+    PLAN R2 (tasks.md 2026-12-11): stage_backgrounds() draws from the FULL TCB category zips, which
+    are not redistributed. The released list names every staged file (bg_L<n>/<Category>__NNNN.jpg)
+    and its Flickr photo; given the same files under the same names, RVM's generator draws exactly
+    the same composites. The folder must hold exactly `count` images.
+    """
+    names = sorted(n for n in os.listdir(src_dir) if n.lower().endswith(IMG_EXT))
+    if len(names) != count:
+        raise SystemExit(f"{src_dir}: {len(names)} staged backgrounds, expected {count}")
+    os.makedirs(dest, exist_ok=True)
+    stray = sorted(set(os.listdir(dest)) - set(names))
+    if stray:
+        raise SystemExit(f"{dest} already holds other files ({stray[:3]}); use a fresh --out")
+    for n in names:
+        shutil.copyfile(os.path.join(src_dir, n), os.path.join(dest, n))
+    return names
+
+
 def stage_flat_backgrounds(src_dir: str, count: int, dest: str, rng: random.Random) -> List[str]:
     """Stage `count` background images from a FLAT directory, for the isolation test.
 
@@ -336,6 +356,10 @@ def main() -> int:
                     help="FLAT directory of background images, used instead of the graded "
                          "TCB bands. Produces a single-level tree -- for the isolation test "
                          "that varies background source alone. See stage_flat_backgrounds.")
+    ap.add_argument("--staged-backgrounds", default=None,
+                    help="folder with bg_L1..bg_L5 of already staged backgrounds (the released "
+                         "download script writes it); replaces --tcb-dir and reproduces the "
+                         "published sets exactly")
     ap.add_argument("--out", required=True, help="root of the spectrum to build")
     ap.add_argument("--subset", default="videomatte_static",
                     help="TCB is stills, so these are static-background composites; do not "
@@ -363,8 +387,8 @@ def main() -> int:
         bands = [{"level": 1, "members": ["flat"], "mean_distance": 0.0}]
         log(f"[info] ISOLATION MODE: one level, backgrounds from {args.background_dir}")
     else:
-        if not args.tcb_dir:
-            raise SystemExit("--tcb-dir is required unless --background-dir is given")
+        if not args.tcb_dir and not args.staged_backgrounds:
+            raise SystemExit("--tcb-dir or --staged-backgrounds is required unless --background-dir is given")
         bands = grading["bands"]
         log(f"[info] {len(bands)} bands from {args.grading}: "
             + "; ".join(f"L{b['level']}({len(b['members'])} cats)" for b in bands))
@@ -410,6 +434,9 @@ def main() -> int:
             backgrounds = [os.path.basename(p) for p in
                            stage_flat_backgrounds(args.background_dir, len(clips),
                                                   bg_dir, rng)]
+        elif args.staged_backgrounds:
+            backgrounds = copy_staged_backgrounds(
+                os.path.join(args.staged_backgrounds, f"bg_L{level}"), len(clips), bg_dir)
         else:
             backgrounds = stage_backgrounds(args.tcb_dir, band["members"], len(clips),
                                             bg_dir, rng)
