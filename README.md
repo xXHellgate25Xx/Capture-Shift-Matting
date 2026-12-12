@@ -163,13 +163,21 @@ same machine.
 
 ## Release assets
 
-Not in git, attached to the GitHub release (TODO(authors): upload):
+The trained weights and the raw results are attached as two zip files to the
+[v1.0 release](https://github.com/xXHellgate25Xx/Capture-Shift-Matting/releases/tag/v1.0).
+Unzip both at the root of this repository: `results.zip` unpacks into `results/` and
+`analysis_outputs/`, `checkpoints.zip` into `checkpoints/`.
 
-- `results.zip`: the per-clip result JSONs behind every table and figure.
-- `checkpoints.zip`: GRU-TTT heads (stock MobileNetV3 and its two further seeds, ResNet-50,
-  on the fitted RVM, joint), Pixel-TTT heads, the fitted RVM, the jointly trained RVM, the
-  blur-augmented decoder, and the three fitted MODNet bases (fit-1 to fit-3). Each result JSON
-  records the sha256 of the checkpoint it used.
+- **`results.zip`** (24 MB) holds the per-clip errors behind every table and figure in the paper,
+  one JSON file per model, ladder and set, plus the outputs of the analysis scripts.
+- **`checkpoints.zip`** (145 MB) holds every model we trained or fitted: the GRU-TTT heads (on
+  stock MobileNetV3 with three seeds, on ResNet-50, on the fitted RVM, and trained jointly), the
+  Pixel-TTT heads, the fitted and the jointly trained RVM, the blur-augmented decoder, and the
+  three fitted MODNet bases (fit-1 to fit-3), with their training logs.
+
+Each zip includes a manifest listing the sha256 of every file in it, and each result JSON records
+the sha256 of the checkpoint that produced it, so you can check that a result and its weights
+belong together.
 
 <!--
 ## Citation
